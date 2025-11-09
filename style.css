@@ -41,6 +41,10 @@ span {
 }
 .bottom {
   text-align: right;
+  margin-left: 55%;
+  color: rgb(63, 59, 59);
+  background-color: bisque;
+  font-size: 1rem;
 }
 img {
   height: 100%;
